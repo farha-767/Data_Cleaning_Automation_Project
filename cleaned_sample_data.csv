@@ -1,0 +1,6 @@
+customer_name,age,country,purchase_amount
+Alice,25.0,USA,120.0
+Bob,30.0,UK,340.0
+Alice,26.5,USA,120.0
+Alice,28.0,Canada,230.0
+David,25.0,USA,560.0

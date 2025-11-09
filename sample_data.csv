@@ -1,0 +1,6 @@
+Customer Name,Age,Country,Purchase Amount
+Alice,25,USA,120
+Bob,30,UK,340
+Alice,,USA,120
+,28,Canada,
+David,25,,560
